@@ -75,6 +75,13 @@ export default function EmptyRed({ card }) {
       label: "E-Mail",
     });
   }
+  if (card.ubicacion) {
+    socialLinks.push({
+      href: card.ubicacion,
+      icon: "ubicacion.png",
+      label: "Ubicacion",
+    });
+  }
 
   card.redes?.forEach((red) => {
     socialLinks.push({
