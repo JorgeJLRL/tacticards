@@ -1,13 +1,13 @@
 "use client";
 import Styles from "../app/ui/button/button.module.css";
 
-const Mensaje = ({ title }) => {
+const Mensaje = ({ title, card }) => {
   const handleSaveContact = () => {
     const vCard = `BEGIN:VCARD
 VERSION:3.0
-FN:Pedro Baez
-TEL;TYPE=WORK,VOICE:6688562647
-EMAIL:pedrobaez@tacticas.mx
+FN:${card.nombreTarjeta}
+TEL;TYPE=WORK,VOICE:${card.telefonoMovil ? card.telefonoMovil : card.telefonoFijo}
+EMAIL:${card?.direccionCorreo ? card?.direccionCorreo : ""}
 
 END:VCARD`;
 
@@ -17,7 +17,7 @@ END:VCARD`;
 
       const link = document.createElement("a");
       link.href = url;
-      link.setAttribute("download", "Pedro-Baez.vcf");
+      link.setAttribute("download", "archivo.vcf");
       link.style.display = "none";
       document.body.appendChild(link);
       link.click();
