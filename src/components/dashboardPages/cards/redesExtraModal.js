@@ -21,6 +21,7 @@ export default function RedesExtraModal({ openRedesModal, closeRedesModal, addSo
     { titulo: "Threads", img: "threads.png" },
     { titulo: "YouTube", img: "youtube.png" },
     { titulo: "Twitch", img: "twitch.png" },
+    { titulo: "TikTok", img: "tiktok.png" },
   ];
   const redesContacto = [
     { titulo: "WhatsApp", img: "whatsapp.png" },
