@@ -1,6 +1,6 @@
 import style from "./red.module.css";
 import "tailwindcss/tailwind.css";
-import copiarEnlaceComponent from "./copiarEnlaceComponent";
+import CopiarEnlaceComponent from "./copiarEnlaceComponent";
 
 export default function EmptyRed({ card, cardId }) {
   const styleFlex = "items-center justify-center flex flex-col text-center flex-wrap";
@@ -139,7 +139,7 @@ export default function EmptyRed({ card, cardId }) {
         </div>
       ))}
       {/* Copiar Enlace */}
-      <copiarEnlaceComponent cardId={cardId}></copiarEnlaceComponent>
+      <CopiarEnlaceComponent cardId={cardId}></CopiarEnlaceComponent>
     </div>
   );
 }
