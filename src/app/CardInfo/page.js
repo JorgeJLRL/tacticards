@@ -211,7 +211,7 @@ function CardInfoClient() {
             </button>
           </div>
 
-          <EmptyRed card={card}></EmptyRed>
+          <EmptyRed card={card} cardId={cardId}></EmptyRed>
         </div>
       </div>
     </>
