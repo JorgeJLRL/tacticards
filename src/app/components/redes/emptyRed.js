@@ -1,7 +1,8 @@
 import style from "./red.module.css";
 import "tailwindcss/tailwind.css";
+import copiarEnlaceComponent from "./copiarEnlaceComponent";
 
-export default function EmptyRed({ card }) {
+export default function EmptyRed({ card, cardId }) {
   const styleFlex = "items-center justify-center flex flex-col text-center flex-wrap";
 
   // Helper function to chunk array into groups of 3
@@ -79,7 +80,7 @@ export default function EmptyRed({ card }) {
     socialLinks.push({
       href: card.ubicacion,
       icon: "ubicacion.png",
-      label: "Ubicacion",
+      label: "Ubicación",
     });
   }
 
@@ -137,6 +138,8 @@ export default function EmptyRed({ card }) {
           ))}
         </div>
       ))}
+      {/* Copiar Enlace */}
+      <copiarEnlaceComponent cardId={cardId}></copiarEnlaceComponent>
     </div>
   );
 }
