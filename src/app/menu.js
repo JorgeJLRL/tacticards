@@ -90,17 +90,17 @@ export default function Menu() {
                     <button onClick={toggleState}>Comprar</button>
                   </p>
                 </Link>
-                <Link href="/#Preguntas" prefetch={false}>
+                <Link href="#Preguntas" prefetch={false}>
                   <p className="textMenu font-CenturyGothic text-lg">
                     <button onClick={toggleState}>Preguntas Frecuentes</button>
                   </p>
                 </Link>
-                <Link href="/">
+                <Link href="#contactanos">
                   <p className="textMenu font-CenturyGothic text-lg">
                     <button onClick={toggleState}>Contacto</button>
                   </p>
                 </Link>
-                <Link href="#contactanos">
+                <Link href={localStorage.getItem("token") ? "/dashboard/cards" : "/login"}>
                   <p className="textMenu font-CenturyGothic text-lg">
                     <button onClick={toggleState}>Plataforma Cliente</button>
                   </p>
