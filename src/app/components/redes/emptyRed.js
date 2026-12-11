@@ -22,6 +22,7 @@ export default function EmptyRed({ card, cardId }) {
       href: `https://wa.me/${card.telefonoMovil.replace(/[^0-9]/g, "")}`,
       icon: "whatsapp.png",
       label: "WhatsApp",
+      target: "_blank",
     });
   }
 
@@ -57,6 +58,7 @@ export default function EmptyRed({ card, cardId }) {
       href: `https://wa.me/${card.whatsappBusiness.replace(/[^0-9]/g, "")}`,
       icon: "unnamed.png",
       label: "WhatsApp Business",
+      target: "_blank",
     });
   }
 
@@ -90,6 +92,7 @@ export default function EmptyRed({ card, cardId }) {
       icon: red.iconoRed,
       label: red.nombreRed,
       isCustom: red.isCustom,
+      target: "_blank",
     });
   });
 
